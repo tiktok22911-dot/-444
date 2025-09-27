@@ -1,0 +1,12 @@
+img {
+    height: 300px;
+    width: 465px;
+}
+
+h2 {
+    background-color: rgb(255, 83, 83);
+    margin-top: 1%;
+    border: 2px solid rgb(122, 122, 122);
+    padding: 30px;
+    padding-right: 30px;
+}
